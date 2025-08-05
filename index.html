@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Divyanshi kulshrestha | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <button id="theme-toggle">🌙 Toggle Dark Mode</button>
+
+    <div class="container">
+      <h1>Divyanshi kulshrestha</h1>
+      <p>Web Developer | Designer | Programmer</p>
+    </div>
+  </header>
+
+  <section class="home">
+    <div class="container">
+      <img src="your-photo.jpg" alt="Your Photo" class="profile-img">
+      <h2>Hi, I'm Divyanshi kulshrestha</h2>
+      <p>I create responsive and engaging websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hello! I'm a passionate web developer with a strong background in front-end and back-end technologies.</p>
+      <ul>
+        <li><strong>Education:</strong> B.Tech in Computer Science</li>
+        <li><strong>Experience:</strong> 2+ years in freelance and internship-based projects</li>
+        <li><strong>Specialties:</strong> React, Node.js, MongoDB, UI/UX</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Git & GitHub</li>
+        <li>Responsive Design</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+
+    <div class="project" onclick="openModal('modal1')">
+      <h3>Expense Tracker</h3>
+      <p>Click to see more...</p>
+    </div>
+
+    <!-- MODAL for Expense Tracker -->
+    <div id="modal1" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal1')">&times;</span>
+        <h2>Expense Tracker</h2>
+        <p>This app helps track expenses using local storage with a budget limit alert system.</p>
+        <a href="#" target="_blank">View Live</a>
+      </div>
+    </div>
+
+    <!-- Add more projects and modals below as needed -->
+  </div>
+</section>
+
+
+  <section class="contact" id="contact">
+  <div class="container">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Divyanshi kulshrestha</p>
+      <p>Email: divyanshikulshrestha9@gmail.com</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
